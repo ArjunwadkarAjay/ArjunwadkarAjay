@@ -9,7 +9,7 @@
 
 # Ajay Arjunwadkar
 
-**AI Engineer** — agents, inference & LLM systems
+**AI Engineer** — AI Native Software, Agents, Inference & LLM systems
 
 Building the AI layer — from agent protocols down to the inference runtime.
 
