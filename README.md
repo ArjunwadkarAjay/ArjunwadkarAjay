@@ -36,6 +36,36 @@ Software + AI today, going deeper on the AI core — with a path toward LLM infe
 
 ## Featured projects
 
+**Filter by topic** — click a tag to open all my repos with that topic.
+
+🤖 **AI & agents**
+
+<p>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:ai-agents"><img src="https://img.shields.io/badge/ai--agents-6366F1?style=flat-square" alt="ai-agents"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:llm"><img src="https://img.shields.io/badge/llm-7C3AED?style=flat-square" alt="llm"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:a2a-protocol"><img src="https://img.shields.io/badge/a2a--protocol-8B5CF6?style=flat-square" alt="a2a-protocol"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:mcp"><img src="https://img.shields.io/badge/mcp-9333EA?style=flat-square" alt="mcp"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:agent-skills"><img src="https://img.shields.io/badge/agent--skills-A855F7?style=flat-square" alt="agent-skills"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:coding-agents"><img src="https://img.shields.io/badge/coding--agents-0EA5E9?style=flat-square" alt="coding-agents"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:rag"><img src="https://img.shields.io/badge/rag-2563EB?style=flat-square" alt="rag"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:machine-learning"><img src="https://img.shields.io/badge/machine--learning-F59E0B?style=flat-square" alt="machine-learning"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:mlops"><img src="https://img.shields.io/badge/mlops-F97316?style=flat-square" alt="mlops"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:edge-ai"><img src="https://img.shields.io/badge/edge--ai-14B8A6?style=flat-square" alt="edge-ai"/></a>
+</p>
+
+🚀 **Apps & product**
+
+<p>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:react"><img src="https://img.shields.io/badge/react-61DAFB?style=flat-square&logo=react&logoColor=black" alt="react"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:typescript"><img src="https://img.shields.io/badge/typescript-3178C6?style=flat-square" alt="typescript"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:nextjs"><img src="https://img.shields.io/badge/nextjs-0D1117?style=flat-square" alt="nextjs"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:python"><img src="https://img.shields.io/badge/python-3776AB?style=flat-square" alt="python"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:javascript"><img src="https://img.shields.io/badge/javascript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="javascript"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:developer-tools"><img src="https://img.shields.io/badge/developer--tools-64748B?style=flat-square" alt="developer-tools"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:fintech"><img src="https://img.shields.io/badge/fintech-10B981?style=flat-square" alt="fintech"/></a>
+<a href="https://github.com/ArjunwadkarAjay?tab=repositories&q=topic:portfolio"><img src="https://img.shields.io/badge/portfolio-EC4899?style=flat-square" alt="portfolio"/></a>
+</p>
+
 | Project | What it does |
 |---|---|
 | [`ai-agent-hub`](https://github.com/ArjunwadkarAjay/ai-agent-hub) | Self-hosted hub exposing **A2A, MCP & Skills** to IDEs, CLIs and autonomous agents |
