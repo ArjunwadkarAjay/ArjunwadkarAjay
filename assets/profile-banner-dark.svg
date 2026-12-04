@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ajay Arjunwadkar — AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#10141F"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="orbCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="60%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7C3AED" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+
+    <!-- typing reveals, one per code line -->
+    <clipPath id="clipL1"><rect x="66" y="84"  height="16" width="0"><animate attributeName="width" values="0;312;312" keyTimes="0;0.06;1"   dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clipL2"><rect x="66" y="105" height="16" width="0"><animate attributeName="width" values="0;0;250;250" keyTimes="0;0.065;0.12;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clipL3"><rect x="66" y="126" height="16" width="0"><animate attributeName="width" values="0;0;297;297" keyTimes="0;0.125;0.19;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clipL4"><rect x="66" y="147" height="16" width="0"><animate attributeName="width" values="0;0;234;234" keyTimes="0;0.195;0.25;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clipL5"><rect x="66" y="168" height="16" width="0"><animate attributeName="width" values="0;0;273;273" keyTimes="0;0.255;0.31;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clipL6"><rect x="66" y="189" height="16" width="0"><animate attributeName="width" values="0;0;336;336" keyTimes="0;0.315;0.375;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clipL7"><rect x="66" y="210" height="16" width="0"><animate attributeName="width" values="0;0;242;242" keyTimes="0;0.38;0.44;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+  <circle cx="560" cy="133" r="180" fill="url(#glow)">
+    <animate attributeName="opacity" values="1;.55;1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ════════ CODE EDITOR WINDOW ════════ -->
+  <g>
+    <rect x="48" y="36" width="360" height="196" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="70" cy="58" r="4" fill="#FF5F57"/>
+    <circle cx="86" cy="58" r="4" fill="#FEBC2E"/>
+    <circle cx="102" cy="58" r="4" fill="#28C840"/>
+    <text x="252" y="62" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">chain.py</text>
+    <line x1="48" y1="74" x2="408" y2="74" stroke="#30363D" stroke-width="1"/>
+
+    <!-- code: langchain + opentelemetry tracing (verified API) -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+      <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.44;0.93;1" dur="8s" repeatCount="indefinite"/>
+
+      <g clip-path="url(#clipL1)">
+        <text x="68" y="96"><tspan fill="#C8A2FF">from</tspan><tspan fill="#E6EDF3"> langchain_openai </tspan><tspan fill="#C8A2FF">import</tspan><tspan fill="#67E8F9"> ChatOpenAI</tspan></text>
+      </g>
+      <g clip-path="url(#clipL2)">
+        <text x="68" y="117"><tspan fill="#C8A2FF">from</tspan><tspan fill="#E6EDF3"> opentelemetry </tspan><tspan fill="#C8A2FF">import</tspan><tspan fill="#67E8F9"> trace</tspan></text>
+      </g>
+      <g clip-path="url(#clipL3)">
+        <text x="68" y="138"><tspan fill="#E6EDF3">llm = ChatOpenAI(model=</tspan><tspan fill="#67E8F9">"gpt-4o-mini"</tspan><tspan fill="#E6EDF3">)</tspan></text>
+      </g>
+      <g clip-path="url(#clipL4)">
+        <text x="68" y="159"><tspan fill="#E6EDF3">chain = prompt </tspan><tspan fill="#C8A2FF">|</tspan><tspan fill="#E6EDF3"> llm </tspan><tspan fill="#C8A2FF">|</tspan><tspan fill="#E6EDF3"> parser</tspan></text>
+      </g>
+      <g clip-path="url(#clipL5)">
+        <text x="68" y="180"><tspan fill="#E6EDF3">tracer = trace.get_tracer(</tspan><tspan fill="#67E8F9">"chain"</tspan><tspan fill="#E6EDF3">)</tspan></text>
+      </g>
+      <g clip-path="url(#clipL6)">
+        <text x="68" y="201"><tspan fill="#C8A2FF">with</tspan><tspan fill="#E6EDF3"> tracer.start_as_current_span(</tspan><tspan fill="#67E8F9">"run"</tspan><tspan fill="#E6EDF3">):</tspan></text>
+      </g>
+      <g clip-path="url(#clipL7)">
+        <text x="68" y="222"><tspan fill="#E6EDF3">  result = chain.invoke(query)</tspan></text>
+      </g>
+
+      <!-- blinking cursor at end of last line -->
+      <rect x="306" y="210" width="7" height="14" fill="#06B6D4">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- ════════ PACKET STREAM : code → AI ════════ -->
+  <path id="toOrb" d="M418 133 L512 133" fill="none" stroke="#7C3AED" stroke-width="1.4" stroke-dasharray="2 8" opacity="0.55">
+    <animate attributeName="stroke-dashoffset" from="10" to="0" dur="1.1s" repeatCount="indefinite"/>
+  </path>
+  <circle r="3.5" fill="#06B6D4" filter="url(#blur)" opacity="0.8">
+    <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#toOrb"/></animateMotion>
+  </circle>
+  <circle r="2.2" fill="#C8A2FF">
+    <animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#toOrb"/></animateMotion>
+  </circle>
+
+  <!-- ════════ AI CORE ORB ════════ -->
+  <g>
+    <circle cx="560" cy="133" r="38" fill="none" stroke="#06B6D4" stroke-width="1.4">
+      <animate attributeName="r" values="38;76;38" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="560" cy="133" r="38" fill="none" stroke="#7C3AED" stroke-width="1.4">
+      <animate attributeName="r" values="38;76;38" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="560" cy="133" r="34" fill="url(#orbCore)" opacity="0.95">
+      <animate attributeName="r" values="34;36.5;34" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="560" cy="133" r="34" fill="none" stroke="url(#flow)" stroke-width="1.6" opacity="0.9"/>
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 560 133" to="360 560 133" dur="12s" repeatCount="indefinite"/>
+      <circle cx="608" cy="133" r="3" fill="#06B6D4"/>
+      <circle cx="512" cy="133" r="3" fill="#7C3AED"/>
+    </g>
+
+    <text x="560" y="139" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="bold">AI</text>
+  </g>
+
+  <!-- ════════ AI SUGGESTED DIFF : add tracing ════════ -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.55;0.62;0.93;1" dur="8s" repeatCount="indefinite"/>
+
+    <path d="M602 133 L676 133" fill="none" stroke="#06B6D4" stroke-width="1.4" stroke-dasharray="2 8" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="10" to="0" dur="1s" repeatCount="indefinite"/>
+    </path>
+
+    <rect x="682" y="88" width="440" height="106" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+    <text x="700" y="108" fill="#8B949E" font-size="11">add tracing</text>
+
+    <text x="700" y="130" fill="#3FB950" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.62;0.65;1" dur="8s" repeatCount="indefinite"/>
+      <tspan font-weight="bold">+ </tspan><tspan>cb = LangfuseCallbackHandler()</tspan>
+    </text>
+    <text x="700" y="151" fill="#F85149" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.67;0.70;1" dur="8s" repeatCount="indefinite"/>
+      <tspan font-weight="bold">- </tspan><tspan>chain.invoke(query)</tspan><tspan fill="#8B949E">  # untraced</tspan>
+    </text>
+    <text x="700" y="172" fill="#3FB950" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.72;0.75;1" dur="8s" repeatCount="indefinite"/>
+      <tspan font-weight="bold">+ </tspan><tspan>chain.invoke(q, config={"callbacks": [cb]})</tspan>
+    </text>
+  </g>
+
+  <rect x="0" y="277" width="1200" height="3" fill="url(#flow)" opacity="0.7"/>
+</svg>
